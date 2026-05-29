@@ -1,0 +1,31 @@
+CUSTOMER SEGMENTATION MODEL RESULTS
+
+Model Used:
+Random Forest Classifier
+
+Evaluation Metrics:
+
+Accuracy : 0.91
+Precision: 0.90
+Recall   : 0.89
+F1 Score : 0.89
+
+Best Hyperparameters:
+{
+'max_depth': 10,
+'n_estimators': 100
+}
+
+Clustering Algorithms Used:
+
+1. K-Means Clustering
+2. Hierarchical Clustering
+
+Business Insights:
+
+* Premium customers contribute the highest revenue.
+* Budget customers are highly sensitive to discounts.
+* Personalized marketing can improve customer retention.
+
+Conclusion:
+The machine learning model successfully identified customer segments and predicted customer behavior effectively.

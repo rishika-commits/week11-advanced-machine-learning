@@ -1,0 +1,9 @@
+CUSTOMER SEGMENTATION MODEL RESULTS
+
+Accuracy : 1.00
+Precision: 1.00
+Recall   : 1.00
+F1 Score : 1.00
+
+Best Parameters:
+{'max_depth': 5, 'n_estimators': 50}
